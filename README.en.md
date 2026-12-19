@@ -6,7 +6,7 @@ Native ESM collection of SVG city flags and city metadata for Vladimir Oblast, R
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Владимирской_области) covers 23 cities. The package includes 20 city and municipal flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) and [comparison gallery](gallery/index.html) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
 
 No verified city flag is included for Vyazniki, Petushki, Sudogda.
 
@@ -16,7 +16,7 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 The collection includes the last documented urban settlement flags. Their status may have changed after municipal reorganization. Pokrov temporarily adopted its historical flag. Kirzhach retained its city flag for the municipality. Kovrov uses the 2023 design and Karabanovo uses the diagonal sash.
 
-Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images and the gallery are excluded from the npm package.
+Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images are excluded from the npm package.
 
 ## Preview
 
