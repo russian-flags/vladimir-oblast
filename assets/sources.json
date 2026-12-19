@@ -1,0 +1,760 @@
+{
+  "checkedOn": "2026-12-19",
+  "referenceIndex": {
+    "url": "https://ru.wikipedia.org/wiki/Города_Владимирской_области",
+    "revisionId": null
+  },
+  "commonsCategory": "https://commons.wikimedia.org/wiki/Category:Flags_of_cities_and_villages_of_Vladimir_Oblast",
+  "flags": {
+    "alexandrov": {
+      "city": "Александров",
+      "status": "svg",
+      "path": "assets/alexandrov/index.svg",
+      "referenceMunicipality": "Город Александров",
+      "registerNumber": 11017,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Aleksandrov_(Vladimir_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Aleksandrov_(Vladimir_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Aleksandrov_(Vladimir_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Flag_of_Aleksandrov_(Vladimir_oblast).png",
+        "originalSha256": "ef21a216899bdb897e4b1bddb543f83a22ef2ecf75083c8e4f019f3b364b2b75",
+        "localSha256": "c7b1efe8ac7a02ac5e5e8e0165377142bb7f3980610dc5bc1b8314e0ea270ac0",
+        "transformations": [
+          "high-resolution original",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Александров_(город)",
+        "https://www.vexillographia.ru/russia/subjects/towns/alexan.htm",
+        "https://heraldik.ru/flags/aleksandrov_f.htm",
+        "https://heraldik.ru/reg33/33_aleksandrov_f.gif"
+      ],
+      "files": {
+        "index.svg": "c7b1efe8ac7a02ac5e5e8e0165377142bb7f3980610dc5bc1b8314e0ea270ac0",
+        "original.png": "ef21a216899bdb897e4b1bddb543f83a22ef2ecf75083c8e4f019f3b364b2b75",
+        "preview.png": "321157d1ba6f143537f9bc7cd6e7f23f3e3f6dbe4463a2a72b56af94e9e75d20"
+      }
+    },
+    "vladimir": {
+      "city": "Владимир",
+      "status": "svg",
+      "path": "assets/vladimir/index.svg",
+      "referenceMunicipality": "Город Владимир",
+      "registerNumber": null,
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Vladimir.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Vladimir.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Vladimir.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Flag_of_Vladimir.svg",
+        "originalSha256": "ce6f1ed47ad66cd272ba670ebaea346c17273252dda2c1c1565c257c8d64b35a",
+        "localSha256": "b38dff8d0d8cc410e161a97df9930117a6381bc0bf51c8cc96ea88ca99bf36a8",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Владимир_(город,_Россия)",
+        "https://www.vexillographia.ru/russia/subjects/towns/vladimir.htm",
+        "https://www.vladimir-city.ru/upload/%D0%A3%D0%A1%D0%A2%D0%90%D0%92_%D0%9A%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D0%BD%D1%82%2B%D1%80%D0%B5%D0%B4.12.2025.pdf#page=4"
+      ],
+      "files": {
+        "index.svg": "b38dff8d0d8cc410e161a97df9930117a6381bc0bf51c8cc96ea88ca99bf36a8",
+        "original.svg": "ce6f1ed47ad66cd272ba670ebaea346c17273252dda2c1c1565c257c8d64b35a",
+        "preview.png": "0bfd12f4cb61c27a756e84107fb6276976fc04b5d77d1b03c0c041a4b55ada0f"
+      }
+    },
+    "gorokhovets": {
+      "city": "Гороховец",
+      "status": "svg",
+      "path": "assets/gorokhovets/index.svg",
+      "referenceMunicipality": "Город Гороховец",
+      "registerNumber": 3303,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg",
+        "originalSha256": "23a5ade9af130749c381af6a9c65e9c90234bca8e352a0aef6fd56c061555396",
+        "localSha256": "1d2677c1afeb50de951bdc7381652cbeb0f8559c215da078b2b3dad274521f06",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Гороховец",
+        "https://www.vexillographia.ru/russia/subjects/towns/gorohov.htm",
+        "https://base.garant.ru/19326306/53f89421bbdaf741eb2d1ecc4ddb4c33/"
+      ],
+      "files": {
+        "index.svg": "1d2677c1afeb50de951bdc7381652cbeb0f8559c215da078b2b3dad274521f06",
+        "original.svg": "23a5ade9af130749c381af6a9c65e9c90234bca8e352a0aef6fd56c061555396",
+        "preview.png": "f3c8717159990152beb21716cfa85206da8f6aed8395cf5cc85786bd150e87ba"
+      }
+    },
+    "gus-khrustalny": {
+      "city": "Гусь-Хрустальный",
+      "status": "svg",
+      "path": "assets/gus-khrustalny/index.svg",
+      "referenceMunicipality": "Город Гусь-Хрустальный",
+      "registerNumber": 453,
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg",
+        "originalSha256": "df7251d643b0279313ebb2e71d9224b6b13c40da03545a8f846d44c5722a4971",
+        "localSha256": "8e71105bd5395a4d734af0b293020220883a25ea58f8c161cf4b91e026c31401",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Гусь-Хрустальный",
+        "https://www.vexillographia.ru/russia/subjects/towns/gus.htm",
+        "https://gusadmin.ru/gov/admincity/ustavgoroda.php"
+      ],
+      "files": {
+        "index.svg": "8e71105bd5395a4d734af0b293020220883a25ea58f8c161cf4b91e026c31401",
+        "original.svg": "df7251d643b0279313ebb2e71d9224b6b13c40da03545a8f846d44c5722a4971",
+        "preview.png": "30cd6fad6132bf1211cc29e5ca1b200cefa978b9950a14ed161e0a24292a57df"
+      }
+    },
+    "kameshkovo": {
+      "city": "Камешково",
+      "status": "svg",
+      "path": "assets/kameshkovo/index.svg",
+      "referenceMunicipality": "Город Камешково",
+      "registerNumber": 5734,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Kameshkovo_(Vladimir_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kameshkovo_(Vladimir_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kameshkovo_(Vladimir_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Flag_of_Kameshkovo_(Vladimir_oblast).png",
+        "originalSha256": "a5b33b617aa50a47e179726e1560023c304157ad79d6ba5d115e49c542a3ff33",
+        "localSha256": "6503995003d2a10378109430dcca970272a4622ca19e000a2638f69090d31ef7",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Камешково",
+        "https://www.vexillographia.ru/russia/subjects/towns/kameskov.htm",
+        "https://heraldik.ru/flags/kameshkovo_f.htm",
+        "https://heraldik.ru/reg33/33kamechkovo_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "8283183606c34f2839be629f3375626a75a1fa113b0cbe6f73ac95437b2540ca",
+        "index.svg": "6503995003d2a10378109430dcca970272a4622ca19e000a2638f69090d31ef7",
+        "original.png": "a5b33b617aa50a47e179726e1560023c304157ad79d6ba5d115e49c542a3ff33",
+        "preview.png": "64ed2b3a6d510d0fe2804046366435d91b19ce0664db70e14f1900d87d1887fa"
+      }
+    },
+    "karabanovo": {
+      "city": "Карабаново",
+      "status": "svg",
+      "path": "assets/karabanovo/index.svg",
+      "referenceMunicipality": "Город Карабаново",
+      "registerNumber": 4164,
+      "note": "Использована поздняя версия с диагональной перевязью по «Вексиллографии». В Википедии полоса наклонена иначе. Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "karaban1.gif",
+        "pageUrl": "https://www.vexillographia.ru/russia/subjects/towns/karaban.htm",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "karaban1.gif",
+        "url": "https://www.vexillographia.ru/russia/subjects/towns/images/karaban1.gif",
+        "originalSha256": "a92342fbbc5fc6c79ac735815d4c334a5103ff294a0524e694474b3bbbc6e509",
+        "localSha256": "e754aa37aee6bca60c4a788d67d7e757f31109ea1d6152f7240e310f886f0d73",
+        "transformations": [
+          "ImageGen reference",
+          "manual SVG geometry",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Карабаново",
+        "https://www.vexillographia.ru/russia/subjects/towns/karaban.htm",
+        "https://heraldik.ru/flags/karabanovogp_f.htm",
+        "https://upload.wikimedia.org/wikipedia/commons/8/84/Flag_of_Karabanovo_city.gif",
+        "https://heraldik.ru/reg33/33karabanovo_f.gif"
+      ],
+      "files": {
+        "alternative.gif": "bbc6c6ffd5725bc61915a26044f224db04e64ebd88ab0fb3b1c7951b2ef20d44",
+        "imagegen.png": "fa0960e36feea5e96647226dfd8c2e45aab1c85f27db564d8d408ecff5ab6a97",
+        "index.svg": "e754aa37aee6bca60c4a788d67d7e757f31109ea1d6152f7240e310f886f0d73",
+        "original.gif": "a92342fbbc5fc6c79ac735815d4c334a5103ff294a0524e694474b3bbbc6e509"
+      }
+    },
+    "kirzhach": {
+      "city": "Киржач",
+      "status": "svg",
+      "path": "assets/kirzhach/index.svg",
+      "referenceMunicipality": "Киржачский муниципальный округ",
+      "registerNumber": 4803,
+      "note": "Городской флаг принят округом 30.09.2025. Высота жёлтой полосы составляет 2/9 высоты полотнища.",
+      "reference": {
+        "fileTitle": "Flag_of_Kirzhach_(Vladimirskaya_oblast).gif",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kirzhach_(Vladimirskaya_oblast).gif",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kirzhach_(Vladimirskaya_oblast).gif",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Flag_of_Kirzhach_(Vladimirskaya_oblast).gif",
+        "originalSha256": "86fb3c6dc35c6a6937e631e069924e252eb964d1469b4574a00f75624e3907b9",
+        "localSha256": "9c0c80a13f7f119515c3b544016d3aa3727653bb55e693c627378768e6567125",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Киржач",
+        "https://www.vexillographia.ru/russia/subjects/towns/kirzac.htm",
+        "https://base.garant.ru/412828073/10ed0f917186039eb157d3ba4f962ee5/"
+      ],
+      "files": {
+        "imagegen.png": "1634fef626c5c96e1136139f26239e7de20d2e7863b1f19de33c7f51c17b42f5",
+        "index.svg": "9c0c80a13f7f119515c3b544016d3aa3727653bb55e693c627378768e6567125",
+        "original.gif": "86fb3c6dc35c6a6937e631e069924e252eb964d1469b4574a00f75624e3907b9",
+        "preview.png": "54c111e85898b73f88c9f0b2d49d8411db15aadd74f37a7d2ef83c896e018d10"
+      }
+    },
+    "kovrov": {
+      "city": "Ковров",
+      "status": "svg",
+      "path": "assets/kovrov/index.svg",
+      "referenceMunicipality": "Город Ковров",
+      "registerNumber": 14357,
+      "note": "Решение № 71 от 29.03.2023. Два белых зайца на зелёном поле с жёлтой полосой. В статье о городе приведён старый вариант.",
+      "reference": {
+        "fileTitle": "kowrow.gif",
+        "pageUrl": "https://www.vexillographia.ru/russia/subjects/towns/kovrov.htm",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "kowrow.gif",
+        "url": "https://www.vexillographia.ru/russia/subjects/towns/images/kowrow.gif",
+        "originalSha256": "430f7ea3da9853f59d27891611c1dd83ec5b8063939a59c3f05c6a8ae9285cf2",
+        "localSha256": "2d51f9a3119139ecd580699e3db31374139ba13fbbad5aff94240fdc18116e74",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Ковров",
+        "https://www.vexillographia.ru/russia/subjects/towns/kovrov.htm",
+        "https://base.garant.ru/19328648/741609f9002bd54a24e5c49cb5af953b/",
+        "https://upload.wikimedia.org/wikipedia/commons/6/6d/Flag_of_Kovrov_(Vladimir_oblast).png"
+      ],
+      "files": {
+        "alternative.png": "181fad54a4f3f4e8f524c13fde8cc9dd030bb7de2e4314d89f884c7768c039a0",
+        "imagegen.png": "e8d345b8ad814f5be291af5e0ce07b6e79bb3865ac59c2a80abcfa136cf728dc",
+        "index.svg": "2d51f9a3119139ecd580699e3db31374139ba13fbbad5aff94240fdc18116e74",
+        "original.gif": "430f7ea3da9853f59d27891611c1dd83ec5b8063939a59c3f05c6a8ae9285cf2",
+        "preview.png": "583e877563e1cfd37fdd377b29f7b93f328bd322c5bd0f05ec3ac7d7eaaea326"
+      }
+    },
+    "kolchugino": {
+      "city": "Кольчугино",
+      "status": "svg",
+      "path": "assets/kolchugino/index.svg",
+      "referenceMunicipality": "Кольчугинский муниципальный округ",
+      "registerNumber": null,
+      "note": "Использован флаг муниципального округа.",
+      "reference": {
+        "fileTitle": "Flag_of_Kolchugino_(Vladimir_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kolchugino_(Vladimir_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kolchugino_(Vladimir_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Flag_of_Kolchugino_(Vladimir_oblast).png",
+        "originalSha256": "e9a402b034826be8cdea308f96ce706db61bae7ef386785325ce978f2732bb49",
+        "localSha256": "d8202998b0fb9137af2bf586dd332c95a6af9cb3c681c55f27b6d8214b9feeee",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Кольчугино",
+        "https://www.vexillographia.ru/russia/subjects/towns/kolchug.htm",
+        "https://www.kolchadm.ru/index.php/kolchuginskij-rajon/simvolika",
+        "https://www.heraldicum.ru/russia/texts/2002_kolcug.doc",
+        "https://www.heraldicum.ru/russia/texts/2025_kolcug.pdf",
+        "https://www.kolchadm.ru/downloads/kolchraion/flag.jpg"
+      ],
+      "files": {
+        "imagegen.png": "2ed1f0eec99f1f4553ef5e8798671e20cc76b9b23eab9682e842572ac37051eb",
+        "index.svg": "d8202998b0fb9137af2bf586dd332c95a6af9cb3c681c55f27b6d8214b9feeee",
+        "original.png": "e9a402b034826be8cdea308f96ce706db61bae7ef386785325ce978f2732bb49",
+        "preview.png": "b2029220d285d61ace956fb974f3bc9812d41bb7b7ab665f7190f177df5a4491"
+      }
+    },
+    "kosteryovo": {
+      "city": "Костерёво",
+      "status": "svg",
+      "path": "assets/kosteryovo/index.svg",
+      "referenceMunicipality": "Город Костерёво",
+      "registerNumber": 4112,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "kosterev.gif",
+        "pageUrl": "https://www.vexillographia.ru/russia/subjects/towns/kosterev.htm",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "kosterev.gif",
+        "url": "https://www.vexillographia.ru/russia/subjects/towns/images/kosterev.gif",
+        "originalSha256": "ee7246e8b93d904ad635d4aca1f9fc30f805bdaf9e62b205a67c6949756a2283",
+        "localSha256": "b92d60032f6adc59acc60cc43c3466ef633a60318238d865ae24f155e3cd474e",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Костерёво",
+        "https://www.vexillographia.ru/russia/subjects/towns/kosterev.htm",
+        "https://kosterevo.ru/oficzialnaya-simvolika/",
+        "https://upload.wikimedia.org/wikipedia/commons/0/0e/Flag_of_Kosterevo_(Vladimirskaya_oblast).gif"
+      ],
+      "files": {
+        "alternative.gif": "8cbbfa64ce709772478a8752fd68fd569ca8ce0a2497cc94a46d776930b8babd",
+        "imagegen.png": "a8571075c938e11940a0cf72583391c70e29f402dcf96f5ed9c91b41be1c9fc3",
+        "index.svg": "b92d60032f6adc59acc60cc43c3466ef633a60318238d865ae24f155e3cd474e",
+        "original.gif": "ee7246e8b93d904ad635d4aca1f9fc30f805bdaf9e62b205a67c6949756a2283",
+        "preview.png": "024f1edc77f711d54a0fa5412adb064abf31aa32743c9c2b284417e71b7c20fd"
+      }
+    },
+    "kurlovo": {
+      "city": "Курлово",
+      "status": "svg",
+      "path": "assets/kurlovo/index.svg",
+      "referenceMunicipality": "Город Курлово",
+      "registerNumber": 5851,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Kurlovo_(Vladimirskaya_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Kurlovo_(Vladimirskaya_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Kurlovo_(Vladimirskaya_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Flag_of_Kurlovo_(Vladimirskaya_oblast).png",
+        "originalSha256": "5bf6e99eee7d2591bb8557bf3c12a131b250e9c5ca7388883afb43f577c4b420",
+        "localSha256": "46991d262cd827a7eb417a4b3cda7365c6bca627ecf79296bd77be1d1802132a",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Курлово",
+        "https://www.vexillographia.ru/russia/subjects/towns/kurlovo.htm",
+        "https://heraldik.ru/flags/kurlovo_f.htm",
+        "https://heraldik.ru/reg33/33kurlovo_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "26c31bdb038ea3d57247f77d1665d28c7a19c8e0ef12f244deb463b903c7fdcc",
+        "index.svg": "46991d262cd827a7eb417a4b3cda7365c6bca627ecf79296bd77be1d1802132a",
+        "original.png": "5bf6e99eee7d2591bb8557bf3c12a131b250e9c5ca7388883afb43f577c4b420",
+        "preview.png": "6f7dedae1e38e7b8fd26c76e4b6747fe7d7cbd3c8d375d596ae07adbc7ed2244"
+      }
+    },
+    "lakinsk": {
+      "city": "Лакинск",
+      "status": "svg",
+      "path": "assets/lakinsk/index.svg",
+      "referenceMunicipality": "Город Лакинск",
+      "registerNumber": 6325,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Lakinsk_(Vladimirskaya_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Lakinsk_(Vladimirskaya_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Lakinsk_(Vladimirskaya_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Flag_of_Lakinsk_(Vladimirskaya_oblast).png",
+        "originalSha256": "8171a4fe51202488b6e4fe555c9326a582471943ee70c08364dcf668e1c5f982",
+        "localSha256": "9dd0e07b7eb870f3b37dceefc589650e42d2009db3f2ea9b46acd2f2e52b54b9",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Лакинск",
+        "https://www.vexillographia.ru/russia/subjects/towns/lakinsk.htm",
+        "https://heraldik.ru/flags/lakinsk_f.htm",
+        "https://heraldik.ru/reg33/33lakinsk_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "283e3bac14a62a2d016c6d5b1c695be54c7d580cbe8497a9f2eb4875b22f5c35",
+        "index.svg": "9dd0e07b7eb870f3b37dceefc589650e42d2009db3f2ea9b46acd2f2e52b54b9",
+        "original.png": "8171a4fe51202488b6e4fe555c9326a582471943ee70c08364dcf668e1c5f982",
+        "preview.png": "15123697b552327984d156510262eadcdd9576d2026b9a86655a8e382a825c00"
+      }
+    },
+    "melenki": {
+      "city": "Меленки",
+      "status": "svg",
+      "path": "assets/melenki/index.svg",
+      "referenceMunicipality": "Город Меленки",
+      "registerNumber": 12069,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Melenki.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Melenki.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Melenki.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Flag_of_Melenki.png",
+        "originalSha256": "b44124362ce21b37433a3a7e1764f4a876e5a853c99fb694e4ef8797b18aa80c",
+        "localSha256": "def33f1aa1e6a9fdcf4c8d742f65778c6d917ad361b5e302c706885f57d3214d",
+        "transformations": [
+          "ImageGen reference",
+          "manual SVG geometry",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Меленки",
+        "https://www.vexillographia.ru/russia/subjects/towns/melenki1.htm",
+        "https://heraldik.ru/flags/melenki_f.htm",
+        "https://heraldik.ru/reg33/33_melenki_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "51670d6d4d7565d1c948ce84f9ee6eeb30aa0f3328684aebaf3b66cbf92d0008",
+        "index.svg": "def33f1aa1e6a9fdcf4c8d742f65778c6d917ad361b5e302c706885f57d3214d",
+        "original.png": "b44124362ce21b37433a3a7e1764f4a876e5a853c99fb694e4ef8797b18aa80c",
+        "preview.png": "77d6d7b5b12a2b4efad4ff9737937476101d1f290a7d1d5e5fc88f5e46f52c8e"
+      }
+    },
+    "pokrov": {
+      "city": "Покров",
+      "status": "svg",
+      "path": "assets/pokrov/index.svg",
+      "referenceMunicipality": "Городской округ Покров",
+      "registerNumber": null,
+      "note": "Решение № 13/2 от 19.02.2026 о временном использовании исторического флага. Пропорции приведены к 3:2, полосы к 1:3:1. У иллюстрации администрации другие размеры.",
+      "reference": {
+        "fileTitle": "image003.png",
+        "pageUrl": "https://www.pokrovcity.ru/city/gerb.php",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "image003.png",
+        "url": "https://www.pokrovcity.ru/upload/medialibrary/e70/image003.png",
+        "originalSha256": "3567e8da03f00e1ec39572787628814cf41f19e542994c44deddab18c2f9d7aa",
+        "localSha256": "5348e6a8ab5c5e4b260bd82a2c9b80b16589160e059cc6451fe82195b6b3c735",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Покров_(город,_Россия)",
+        "https://www.vexillographia.ru/russia/subjects/towns/pokrov.htm",
+        "https://www.pokrovcity.ru/city/gerb.php",
+        "https://base.garant.ru/413952478/"
+      ],
+      "files": {
+        "imagegen.png": "3fd275fa05a16a99d9339def0c68c2cc3b68467fec225db2fce86cc89cb64f7f",
+        "index.svg": "5348e6a8ab5c5e4b260bd82a2c9b80b16589160e059cc6451fe82195b6b3c735",
+        "original.png": "3567e8da03f00e1ec39572787628814cf41f19e542994c44deddab18c2f9d7aa",
+        "preview.png": "53939e1adaf42f7a96f73a1cff2d9ac6d3b4a2a4ffdd0f00612b234410fd326b"
+      }
+    },
+    "raduzhny": {
+      "city": "Радужный",
+      "status": "svg",
+      "path": "assets/raduzhny/index.svg",
+      "referenceMunicipality": "Город Радужный",
+      "registerNumber": 1147,
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Raduzhny_(Vladimir_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Raduzhny_(Vladimir_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Raduzhny_(Vladimir_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Flag_of_Raduzhny_(Vladimir_oblast).png",
+        "originalSha256": "6bb42a6a7a6b2a350d71ab356a8c54a1241768bb7bbc1d0d3300991f3172dca8",
+        "localSha256": "5b92fe981a839f5687efc6d46d116f3cca3caca46be8ad2e0b6c8dfff71b64ed",
+        "transformations": [
+          "ImageGen reference",
+          "manual SVG geometry",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Радужный_(Владимирская_область)",
+        "https://www.vexillographia.ru/russia/subjects/towns/raduzhny.htm",
+        "https://raduzhnyi-city.ru/city/gerb.php",
+        "https://raduzhnyi-city.ru/upload/medialibrary/f95/flag.jpg"
+      ],
+      "files": {
+        "imagegen.png": "b74a868d3a4db24d8ea2c3b87e9cf4be211d1541b1d367988114c1b157c64960",
+        "index.svg": "5b92fe981a839f5687efc6d46d116f3cca3caca46be8ad2e0b6c8dfff71b64ed",
+        "original.png": "6bb42a6a7a6b2a350d71ab356a8c54a1241768bb7bbc1d0d3300991f3172dca8"
+      }
+    },
+    "sobinka": {
+      "city": "Собинка",
+      "status": "svg",
+      "path": "assets/sobinka/index.svg",
+      "referenceMunicipality": "Город Собинка",
+      "registerNumber": 3420,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Sobinka.gif",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Sobinka.gif",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Sobinka.gif",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Flag_of_Sobinka.gif",
+        "originalSha256": "b781509c9e01edd17c1738ca6559292cf3111e02fbf9f7e94947ef392d289405",
+        "localSha256": "3d1570b05be5fb5562d29687c0b71b841c4a542d7b9551056f714ea01b57f9f2",
+        "transformations": [
+          "ImageGen reference",
+          "manual SVG geometry",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Собинка",
+        "https://www.vexillographia.ru/russia/subjects/towns/sobinka.htm",
+        "https://heraldik.ru/flags/sobinka_f.htm",
+        "https://heraldik.ru/reg33/33sobinka_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "af79515224e75433373099dbb97ebe1fd6c7b1b7c745fd23114307c0ecfef4e0",
+        "index.svg": "3d1570b05be5fb5562d29687c0b71b841c4a542d7b9551056f714ea01b57f9f2",
+        "original.gif": "b781509c9e01edd17c1738ca6559292cf3111e02fbf9f7e94947ef392d289405"
+      }
+    },
+    "strunino": {
+      "city": "Струнино",
+      "status": "svg",
+      "path": "assets/strunino/index.svg",
+      "referenceMunicipality": "Город Струнино",
+      "registerNumber": 4278,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Strunino_city.gif",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Strunino_city.gif",
+        "mediaType": "image/gif"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Strunino_city.gif",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Flag_of_Strunino_city.gif",
+        "originalSha256": "693be009be34adeb552d827dbf59ba5a750ae9d11759eaff372bbec272998929",
+        "localSha256": "bbb003db14c34e18a68910caf03f6eaaffe89b9ebfd9bbf8cb819a45931f0659",
+        "transformations": [
+          "ImageGen reference",
+          "manual SVG geometry",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Струнино",
+        "https://www.vexillographia.ru/russia/subjects/towns/strunino.htm",
+        "https://heraldik.ru/flags/strunino_f.htm",
+        "https://heraldik.ru/reg33/33strunino_f.gif"
+      ],
+      "files": {
+        "imagegen.png": "37cb91039c15bc1b32752f4c917660717122fbbd68b8e5ae6f750e9b8a15e7cb",
+        "index.svg": "bbb003db14c34e18a68910caf03f6eaaffe89b9ebfd9bbf8cb819a45931f0659",
+        "original.gif": "693be009be34adeb552d827dbf59ba5a750ae9d11759eaff372bbec272998929"
+      }
+    },
+    "suzdal": {
+      "city": "Суздаль",
+      "status": "svg",
+      "path": "assets/suzdal/index.svg",
+      "referenceMunicipality": "Город Суздаль",
+      "registerNumber": 1347,
+      "note": "Бурый сокол по уточнённому описанию. Белый сокол относится к прежней редакции.",
+      "reference": {
+        "fileTitle": "Flag_of_Suzdal_(Vladimir_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Suzdal_(Vladimir_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Suzdal_(Vladimir_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Flag_of_Suzdal_(Vladimir_oblast).png",
+        "originalSha256": "31c6e97cced56e6abe11aec048adea12e6579791caf1abfad0803b188404651d",
+        "localSha256": "06c850032040e1654fc75cb64c6e771eca7986f55e138a4099ff26507ed5b43f",
+        "transformations": [
+          "ImageGen",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Суздаль",
+        "https://www.vexillographia.ru/russia/subjects/towns/suzdal.htm",
+        "https://base.garant.ru/19322844/5633a92d35b966c2ba2f1e859e7bdd69/"
+      ],
+      "files": {
+        "imagegen.png": "2a08fdb5867812dfa38ada6f1b77d6655132f911019610b0896d37bc1198399c",
+        "index.svg": "06c850032040e1654fc75cb64c6e771eca7986f55e138a4099ff26507ed5b43f",
+        "original.png": "31c6e97cced56e6abe11aec048adea12e6579791caf1abfad0803b188404651d",
+        "preview.png": "f701f31b00eedbd886268c52f2822e8d04a759f7fdc1168723707bd435937f38"
+      }
+    },
+    "yuryev-polsky": {
+      "city": "Юрьев-Польский",
+      "status": "svg",
+      "path": "assets/yuryev-polsky/index.svg",
+      "referenceMunicipality": "Город Юрьев-Польский",
+      "registerNumber": 12222,
+      "note": "Использован флаг городского поселения. Действие после муниципальной реформы отдельно не подтверждено.",
+      "reference": {
+        "fileTitle": "Flag_of_Yuryev-Polsky.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Yuryev-Polsky.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Yuryev-Polsky.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_Yuryev-Polsky.png",
+        "originalSha256": "3202165e7db387c9dcbfcea992ba8e521134de405cb344c6c0dda30c2f167091",
+        "localSha256": "1a1b2a0459213d7ee1fc95bb26d95e2b46eef75eb532e743cef8378c42e31697",
+        "transformations": [
+          "high-resolution original",
+          "palette separation",
+          "Potrace cubic curves",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Юрьев-Польский",
+        "https://www.vexillographia.ru/russia/subjects/towns/yuriev.htm",
+        "https://base.garant.ru/412509454/"
+      ],
+      "files": {
+        "index.svg": "1a1b2a0459213d7ee1fc95bb26d95e2b46eef75eb532e743cef8378c42e31697",
+        "original.png": "3202165e7db387c9dcbfcea992ba8e521134de405cb344c6c0dda30c2f167091",
+        "preview.png": "defa16128ce38f02c9369ceb0df9512a77015cec2cc798fa0a84dae5a5b6e4d0"
+      }
+    },
+    "murom": {
+      "city": "Муром",
+      "status": "svg",
+      "path": "assets/murom/index.svg",
+      "referenceMunicipality": "Округ Муром",
+      "registerNumber": null,
+      "note": "Калачи построены по иллюстрации администрации Мурома. Промежуточный ImageGen выполнен по версии Викисклада.",
+      "reference": {
+        "fileTitle": "image.png",
+        "pageUrl": "https://murom.info/flag/",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "image.png",
+        "url": "https://murom.info/wp-content/uploads/2025/05/image.png",
+        "originalSha256": "52c13eee5a40f66b2b74fb218ac661e18e52c89074e299e4d775d2b977007a29",
+        "localSha256": "c42d4421ba54e9827b1cc4f9deb172ba4056440c4271478450498bcc28501101",
+        "transformations": [
+          "ImageGen comparison with Commons",
+          "manual SVG geometry per municipal illustration",
+          "SVGO 4 multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Муром",
+        "https://www.vexillographia.ru/russia/subjects/towns/murom.htm",
+        "https://murom.info/flag/",
+        "https://upload.wikimedia.org/wikipedia/commons/e/e0/Flag_of_Murom_(Vladimirskaya_oblast).png"
+      ],
+      "files": {
+        "alternative.png": "4c90201faab5bf5d3b1664cdf2cc2ded48868dca7ec7118d1b467e4a823b6e64",
+        "imagegen.png": "a9138c2e7d32c354845e98833e0860b7173de8647cc29cca164e09efa835c87a",
+        "index.svg": "c42d4421ba54e9827b1cc4f9deb172ba4056440c4271478450498bcc28501101",
+        "original.png": "52c13eee5a40f66b2b74fb218ac661e18e52c89074e299e4d775d2b977007a29",
+        "preview.png": "5ac29912837e27c29999845283eae4bcb47b09048e31f8bebf40fe2928fcdbfe"
+      }
+    }
+  },
+  "excluded": {
+    "vyazniki": {
+      "city": "Вязники",
+      "reason": "Найден флаг района. Отдельный городской флаг не подтверждён.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Вязники",
+        "https://www.vexillographia.ru/russia/subjects/towns/vyazniki1.htm",
+        "https://heraldik.ru/flags/viaznikovskiyregion_f.htm"
+      ]
+    },
+    "petushki": {
+      "city": "Петушки",
+      "reason": "Устав упоминает флаг. Для города не найден проверяемый рисунок. Районная версия и проект для округа различаются.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Петушки_(город)",
+        "https://www.vexillographia.ru/russia/subjects/towns/petuhi.htm",
+        "https://base.garant.ru/19392711/",
+        "https://www.heraldicum.ru/russia/texts/2026_petush.pdf"
+      ]
+    },
+    "sudogda": {
+      "city": "Судогда",
+      "reason": "Найден флаг района. Отдельный городской флаг не подтверждён.",
+      "sources": [
+        "https://ru.wikipedia.org/wiki/Судогда",
+        "https://www.vexillographia.ru/russia/subjects/towns/sudogda.htm",
+        "https://base.garant.ru/19402439/"
+      ]
+    }
+  }
+}
