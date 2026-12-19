@@ -16,7 +16,7 @@ Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flag
 
 The collection includes the last documented urban settlement flags. Their status may have changed after municipal reorganization. Pokrov temporarily adopted its historical flag. Kirzhach retained its city flag for the municipality. Kovrov uses the 2023 design and Karabanovo uses the diagonal sash.
 
-Originals and review images are stored alongside each SVG in the repository. Small raster images were enlarged individually with ImageGen. Native SVG sources have PNG renders. Working images are excluded from the npm package.
+Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
 
 ## Preview
 

@@ -32,9 +32,7 @@ for (const {slug, nameRu} of settlements) {
   const entry = catalog.flags[slug];
   assert.equal(entry.city, nameRu);
   assert.equal(entry.files["index.svg"], entry.source.localSha256);
-  assert.ok(Object.entries(entry.files).some(([name, hash]) =>
-    name.startsWith("original.") && hash === entry.source.originalSha256
-  ));
+  assert.match(entry.source.originalSha256, /^[a-f0-9]{64}$/);
   for (const [file, hash] of Object.entries(entry.files)) {
     const bytes = await readFile(join(root, "assets", slug, file));
     assert.equal(createHash("sha256").update(bytes).digest("hex"), hash, slug + "/" + file);
