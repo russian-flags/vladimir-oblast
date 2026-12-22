@@ -6,7 +6,7 @@ ESM-коллекция SVG-флагов городов Владимирской 
 
 В [списке городов](https://ru.wikipedia.org/wiki/Города_Владимирской_области) Владимирской области 23 города. В пакет вошли 20 флагов городов и муниципальных образований. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Без подтверждённого отдельного флага в пакете остались Вязники, Петушки, Судогда.
 
@@ -16,32 +16,32 @@ ESM-коллекция SVG-флагов городов Владимирской 
 
 Включены последние найденные флаги городских поселений. После муниципальной реформы их статус мог измениться. У Покрова исторический флаг принят временно, у Киржача городской флаг принят округом. Для Коврова использована версия 2023 года, для Карабанова — вариант с диагональной перевязью.
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 ## Превью
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Александров | <img src="./assets/alexandrov/index.svg" width="120" alt="Александров"> | `alexandrov` |
-| Владимир | <img src="./assets/vladimir/index.svg" width="120" alt="Владимир"> | `vladimir` |
-| Гороховец | <img src="./assets/gorokhovets/index.svg" width="120" alt="Гороховец"> | `gorokhovets` |
-| Гусь-Хрустальный | <img src="./assets/gus-khrustalny/index.svg" width="120" alt="Гусь-Хрустальный"> | `gus-khrustalny` |
-| Камешково | <img src="./assets/kameshkovo/index.svg" width="120" alt="Камешково"> | `kameshkovo` |
-| Карабаново | <img src="./assets/karabanovo/index.svg" width="120" alt="Карабаново"> | `karabanovo` |
-| Киржач | <img src="./assets/kirzhach/index.svg" width="120" alt="Киржач"> | `kirzhach` |
-| Ковров | <img src="./assets/kovrov/index.svg" width="120" alt="Ковров"> | `kovrov` |
-| Кольчугино | <img src="./assets/kolchugino/index.svg" width="120" alt="Кольчугино"> | `kolchugino` |
-| Костерёво | <img src="./assets/kosteryovo/index.svg" width="120" alt="Костерёво"> | `kosteryovo` |
-| Курлово | <img src="./assets/kurlovo/index.svg" width="120" alt="Курлово"> | `kurlovo` |
-| Лакинск | <img src="./assets/lakinsk/index.svg" width="120" alt="Лакинск"> | `lakinsk` |
-| Меленки | <img src="./assets/melenki/index.svg" width="120" alt="Меленки"> | `melenki` |
-| Покров | <img src="./assets/pokrov/index.svg" width="120" alt="Покров"> | `pokrov` |
-| Радужный | <img src="./assets/raduzhny/index.svg" width="120" alt="Радужный"> | `raduzhny` |
-| Собинка | <img src="./assets/sobinka/index.svg" width="120" alt="Собинка"> | `sobinka` |
-| Струнино | <img src="./assets/strunino/index.svg" width="120" alt="Струнино"> | `strunino` |
-| Суздаль | <img src="./assets/suzdal/index.svg" width="120" alt="Суздаль"> | `suzdal` |
-| Юрьев-Польский | <img src="./assets/yuryev-polsky/index.svg" width="120" alt="Юрьев-Польский"> | `yuryev-polsky` |
-| Муром | <img src="./assets/murom/index.svg" width="120" alt="Муром"> | `murom` |
+| [Александров](<https://commons.wikimedia.org/wiki/File:Flag_of_Aleksandrov_(Vladimir_oblast).png>) | <img src="./assets/alexandrov/index.svg" width="120" alt="Александров"> | `alexandrov` |
+| [Владимир](<https://commons.wikimedia.org/wiki/File:Flag_of_Vladimir.svg>) | <img src="./assets/vladimir/index.svg" width="120" alt="Владимир"> | `vladimir` |
+| [Гороховец](<https://commons.wikimedia.org/wiki/File:Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg>) | <img src="./assets/gorokhovets/index.svg" width="120" alt="Гороховец"> | `gorokhovets` |
+| [Гусь-Хрустальный](<https://commons.wikimedia.org/wiki/File:Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg>) | <img src="./assets/gus-khrustalny/index.svg" width="120" alt="Гусь-Хрустальный"> | `gus-khrustalny` |
+| [Камешково](<https://commons.wikimedia.org/wiki/File:Flag_of_Kameshkovo_(Vladimir_oblast).png>) | <img src="./assets/kameshkovo/index.svg" width="120" alt="Камешково"> | `kameshkovo` |
+| [Карабаново](<https://www.vexillographia.ru/russia/subjects/towns/karaban.htm>) | <img src="./assets/karabanovo/index.svg" width="120" alt="Карабаново"> | `karabanovo` |
+| [Киржач](<https://commons.wikimedia.org/wiki/File:Flag_of_Kirzhach_(Vladimirskaya_oblast).gif>) | <img src="./assets/kirzhach/index.svg" width="120" alt="Киржач"> | `kirzhach` |
+| [Ковров](<https://www.vexillographia.ru/russia/subjects/towns/kovrov.htm>) | <img src="./assets/kovrov/index.svg" width="120" alt="Ковров"> | `kovrov` |
+| [Кольчугино](<https://commons.wikimedia.org/wiki/File:Flag_of_Kolchugino_(Vladimir_oblast).png>) | <img src="./assets/kolchugino/index.svg" width="120" alt="Кольчугино"> | `kolchugino` |
+| [Костерёво](<https://www.vexillographia.ru/russia/subjects/towns/kosterev.htm>) | <img src="./assets/kosteryovo/index.svg" width="120" alt="Костерёво"> | `kosteryovo` |
+| [Курлово](<https://commons.wikimedia.org/wiki/File:Flag_of_Kurlovo_(Vladimirskaya_oblast).png>) | <img src="./assets/kurlovo/index.svg" width="120" alt="Курлово"> | `kurlovo` |
+| [Лакинск](<https://commons.wikimedia.org/wiki/File:Flag_of_Lakinsk_(Vladimirskaya_oblast).png>) | <img src="./assets/lakinsk/index.svg" width="120" alt="Лакинск"> | `lakinsk` |
+| [Меленки](<https://commons.wikimedia.org/wiki/File:Flag_of_Melenki.png>) | <img src="./assets/melenki/index.svg" width="120" alt="Меленки"> | `melenki` |
+| [Покров](<https://www.pokrovcity.ru/city/gerb.php>) | <img src="./assets/pokrov/index.svg" width="120" alt="Покров"> | `pokrov` |
+| [Радужный](<https://commons.wikimedia.org/wiki/File:Flag_of_Raduzhny_(Vladimir_oblast).png>) | <img src="./assets/raduzhny/index.svg" width="120" alt="Радужный"> | `raduzhny` |
+| [Собинка](<https://commons.wikimedia.org/wiki/File:Flag_of_Sobinka.gif>) | <img src="./assets/sobinka/index.svg" width="120" alt="Собинка"> | `sobinka` |
+| [Струнино](<https://commons.wikimedia.org/wiki/File:Flag_of_Strunino_city.gif>) | <img src="./assets/strunino/index.svg" width="120" alt="Струнино"> | `strunino` |
+| [Суздаль](<https://commons.wikimedia.org/wiki/File:Flag_of_Suzdal_(Vladimir_oblast).png>) | <img src="./assets/suzdal/index.svg" width="120" alt="Суздаль"> | `suzdal` |
+| [Юрьев-Польский](<https://commons.wikimedia.org/wiki/File:Flag_of_Yuryev-Polsky.png>) | <img src="./assets/yuryev-polsky/index.svg" width="120" alt="Юрьев-Польский"> | `yuryev-polsky` |
+| [Муром](<https://murom.info/flag/>) | <img src="./assets/murom/index.svg" width="120" alt="Муром"> | `murom` |
 
 ## Возможности
 
@@ -76,6 +76,7 @@ console.log(settlements[0]);
 //   "code": "ALEXANDROV",
 //   "nameRu": "Александров",
 //   "nameEn": "Alexandrov",
+//   "flagAlt": "Флаг: Город Александров",
 //   "aliases": [
 //     "Aleksandrov"
 //   ]
@@ -171,7 +172,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |
