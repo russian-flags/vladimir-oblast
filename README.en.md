@@ -20,28 +20,28 @@ The city names in the preview link to the flag sources. The default image descri
 
 ## Preview
 
-| City | Flag | slug |
-| --- | --- | --- |
-| [Alexandrov](<https://commons.wikimedia.org/wiki/File:Flag_of_Aleksandrov_(Vladimir_oblast).png>) | <img src="./assets/alexandrov/index.svg" width="120" alt="Alexandrov"> | `alexandrov` |
-| [Vladimir](<https://commons.wikimedia.org/wiki/File:Flag_of_Vladimir.svg>) | <img src="./assets/vladimir/index.svg" width="120" alt="Vladimir"> | `vladimir` |
-| [Gorokhovets](<https://commons.wikimedia.org/wiki/File:Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg>) | <img src="./assets/gorokhovets/index.svg" width="120" alt="Gorokhovets"> | `gorokhovets` |
-| [Gus-Khrustalny](<https://commons.wikimedia.org/wiki/File:Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg>) | <img src="./assets/gus-khrustalny/index.svg" width="120" alt="Gus-Khrustalny"> | `gus-khrustalny` |
-| [Kameshkovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kameshkovo_(Vladimir_oblast).png>) | <img src="./assets/kameshkovo/index.svg" width="120" alt="Kameshkovo"> | `kameshkovo` |
-| [Karabanovo](<https://www.vexillographia.ru/russia/subjects/towns/karaban.htm>) | <img src="./assets/karabanovo/index.svg" width="120" alt="Karabanovo"> | `karabanovo` |
-| [Kirzhach](<https://commons.wikimedia.org/wiki/File:Flag_of_Kirzhach_(Vladimirskaya_oblast).gif>) | <img src="./assets/kirzhach/index.svg" width="120" alt="Kirzhach"> | `kirzhach` |
-| [Kovrov](<https://www.vexillographia.ru/russia/subjects/towns/kovrov.htm>) | <img src="./assets/kovrov/index.svg" width="120" alt="Kovrov"> | `kovrov` |
-| [Kolchugino](<https://commons.wikimedia.org/wiki/File:Flag_of_Kolchugino_(Vladimir_oblast).png>) | <img src="./assets/kolchugino/index.svg" width="120" alt="Kolchugino"> | `kolchugino` |
-| [Kosteryovo](<https://www.vexillographia.ru/russia/subjects/towns/kosterev.htm>) | <img src="./assets/kosteryovo/index.svg" width="120" alt="Kosteryovo"> | `kosteryovo` |
-| [Kurlovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kurlovo_(Vladimirskaya_oblast).png>) | <img src="./assets/kurlovo/index.svg" width="120" alt="Kurlovo"> | `kurlovo` |
-| [Lakinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Lakinsk_(Vladimirskaya_oblast).png>) | <img src="./assets/lakinsk/index.svg" width="120" alt="Lakinsk"> | `lakinsk` |
-| [Melenki](<https://commons.wikimedia.org/wiki/File:Flag_of_Melenki.png>) | <img src="./assets/melenki/index.svg" width="120" alt="Melenki"> | `melenki` |
-| [Pokrov](<https://www.pokrovcity.ru/city/gerb.php>) | <img src="./assets/pokrov/index.svg" width="120" alt="Pokrov"> | `pokrov` |
-| [Raduzhny](<https://commons.wikimedia.org/wiki/File:Flag_of_Raduzhny_(Vladimir_oblast).png>) | <img src="./assets/raduzhny/index.svg" width="120" alt="Raduzhny"> | `raduzhny` |
-| [Sobinka](<https://commons.wikimedia.org/wiki/File:Flag_of_Sobinka.gif>) | <img src="./assets/sobinka/index.svg" width="120" alt="Sobinka"> | `sobinka` |
-| [Strunino](<https://commons.wikimedia.org/wiki/File:Flag_of_Strunino_city.gif>) | <img src="./assets/strunino/index.svg" width="120" alt="Strunino"> | `strunino` |
-| [Suzdal](<https://commons.wikimedia.org/wiki/File:Flag_of_Suzdal_(Vladimir_oblast).png>) | <img src="./assets/suzdal/index.svg" width="120" alt="Suzdal"> | `suzdal` |
-| [Yuryev-Polsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Yuryev-Polsky.png>) | <img src="./assets/yuryev-polsky/index.svg" width="120" alt="Yuryev-Polsky"> | `yuryev-polsky` |
-| [Murom](<https://murom.info/flag/>) | <img src="./assets/murom/index.svg" width="120" alt="Murom"> | `murom` |
+| City | Flag | Size | slug |
+| --- | --- | ---: | --- |
+| [Alexandrov](<https://commons.wikimedia.org/wiki/File:Flag_of_Aleksandrov_(Vladimir_oblast).png>) | <img src="./assets/alexandrov/index.svg" width="120" alt="Alexandrov"> | 3.28 KB | `alexandrov` |
+| [Vladimir](<https://commons.wikimedia.org/wiki/File:Flag_of_Vladimir.svg>) | <img src="./assets/vladimir/index.svg" width="120" alt="Vladimir"> | 5.48 KB | `vladimir` |
+| [Gorokhovets](<https://commons.wikimedia.org/wiki/File:Flag_of_Gorokhovets_(Vladimirskaya_oblast).svg>) | <img src="./assets/gorokhovets/index.svg" width="120" alt="Gorokhovets"> | 3.94 KB | `gorokhovets` |
+| [Gus-Khrustalny](<https://commons.wikimedia.org/wiki/File:Flag_of_Gus-Khrustalny_(Vladimir_Oblast).svg>) | <img src="./assets/gus-khrustalny/index.svg" width="120" alt="Gus-Khrustalny"> | 476 bytes | `gus-khrustalny` |
+| [Kameshkovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kameshkovo_(Vladimir_oblast).png>) | <img src="./assets/kameshkovo/index.svg" width="120" alt="Kameshkovo"> | 2.58 KB | `kameshkovo` |
+| [Karabanovo](<https://www.vexillographia.ru/russia/subjects/towns/karaban.htm>) | <img src="./assets/karabanovo/index.svg" width="120" alt="Karabanovo"> | 920 bytes | `karabanovo` |
+| [Kirzhach](<https://commons.wikimedia.org/wiki/File:Flag_of_Kirzhach_(Vladimirskaya_oblast).gif>) | <img src="./assets/kirzhach/index.svg" width="120" alt="Kirzhach"> | 6.63 KB | `kirzhach` |
+| [Kovrov](<https://www.vexillographia.ru/russia/subjects/towns/kovrov.htm>) | <img src="./assets/kovrov/index.svg" width="120" alt="Kovrov"> | 1.52 KB | `kovrov` |
+| [Kolchugino](<https://commons.wikimedia.org/wiki/File:Flag_of_Kolchugino_(Vladimir_oblast).png>) | <img src="./assets/kolchugino/index.svg" width="120" alt="Kolchugino"> | 2.10 KB | `kolchugino` |
+| [Kosteryovo](<https://www.vexillographia.ru/russia/subjects/towns/kosterev.htm>) | <img src="./assets/kosteryovo/index.svg" width="120" alt="Kosteryovo"> | 1.68 KB | `kosteryovo` |
+| [Kurlovo](<https://commons.wikimedia.org/wiki/File:Flag_of_Kurlovo_(Vladimirskaya_oblast).png>) | <img src="./assets/kurlovo/index.svg" width="120" alt="Kurlovo"> | 3.88 KB | `kurlovo` |
+| [Lakinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Lakinsk_(Vladimirskaya_oblast).png>) | <img src="./assets/lakinsk/index.svg" width="120" alt="Lakinsk"> | 2.97 KB | `lakinsk` |
+| [Melenki](<https://commons.wikimedia.org/wiki/File:Flag_of_Melenki.png>) | <img src="./assets/melenki/index.svg" width="120" alt="Melenki"> | 1.74 KB | `melenki` |
+| [Pokrov](<https://www.pokrovcity.ru/city/gerb.php>) | <img src="./assets/pokrov/index.svg" width="120" alt="Pokrov"> | 2.05 KB | `pokrov` |
+| [Raduzhny](<https://commons.wikimedia.org/wiki/File:Flag_of_Raduzhny_(Vladimir_oblast).png>) | <img src="./assets/raduzhny/index.svg" width="120" alt="Raduzhny"> | 635 bytes | `raduzhny` |
+| [Sobinka](<https://commons.wikimedia.org/wiki/File:Flag_of_Sobinka.gif>) | <img src="./assets/sobinka/index.svg" width="120" alt="Sobinka"> | 651 bytes | `sobinka` |
+| [Strunino](<https://commons.wikimedia.org/wiki/File:Flag_of_Strunino_city.gif>) | <img src="./assets/strunino/index.svg" width="120" alt="Strunino"> | 523 bytes | `strunino` |
+| [Suzdal](<https://commons.wikimedia.org/wiki/File:Flag_of_Suzdal_(Vladimir_oblast).png>) | <img src="./assets/suzdal/index.svg" width="120" alt="Suzdal"> | 5.17 KB | `suzdal` |
+| [Yuryev-Polsky](<https://commons.wikimedia.org/wiki/File:Flag_of_Yuryev-Polsky.png>) | <img src="./assets/yuryev-polsky/index.svg" width="120" alt="Yuryev-Polsky"> | 10.22 KB | `yuryev-polsky` |
+| [Murom](<https://murom.info/flag/>) | <img src="./assets/murom/index.svg" width="120" alt="Murom"> | 668 bytes | `murom` |
 
 ## Features
 
